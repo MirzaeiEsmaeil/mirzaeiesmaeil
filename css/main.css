@@ -1,0 +1,26 @@
+/* Main stylesheet — modular imports */
+
+@import url("./abstracts/variables.css");
+@import url("./base/reset.css");
+@import url("./base/global.css");
+@import url("./base/typography.css");
+@import url("./base/background.css");
+@import url("./layout/container.css");
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+@import url("./components/navigation.css");
+@import url("./components/button.css");
+@import url("./components/section-heading.css");
+@import url("./components/service-card.css");
+@import url("./components/skill-card.css");
+@import url("./components/form.css");
+@import url("./components/social-links.css");
+@import url("./pages/hero.css");
+@import url("./pages/about.css");
+@import url("./pages/services.css");
+@import url("./pages/skills.css");
+@import url("./pages/contact.css");
+@import url("./utilities/utilities.css");
+@import url("./utilities/animations.css");
+@import url("./layout/responsive.css");
+@import url("./utilities/accessibility.css");

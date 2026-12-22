@@ -1,0 +1,11 @@
+/* pages/services.css */
+
+.services {
+    background: rgba(16, 23, 34, 0.25);
+}
+
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}

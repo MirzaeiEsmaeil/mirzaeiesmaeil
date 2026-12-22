@@ -1,0 +1,21 @@
+/* pages/contact.css */
+
+.contact {
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(0, 245, 160, 0.05),
+            transparent 70%
+        );
+}
+
+.contact__content {
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+.contact__subtitle {
+    color: var(--color-primary);
+    font-family: var(--font-code);
+    margin-bottom: 35px;
+}

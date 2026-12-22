@@ -1,0 +1,11 @@
+/* pages/skills.css */
+
+.skills {
+    background: var(--color-bg-secondary);
+}
+
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}

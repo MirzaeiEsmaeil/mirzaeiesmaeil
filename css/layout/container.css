@@ -1,0 +1,11 @@
+/* layout/container.css */
+
+.container {
+    width: min(100% - 3rem, var(--container-width));
+    margin-inline: auto;
+}
+
+.section {
+    position: relative;
+    padding-block: 110px;
+}
